@@ -28,6 +28,20 @@
       "size": 2489909760,
       "sha256": "81200d03e843d2ec1ece6eeafe7d13cb6e5211e1fcd336ade55790b683a08330",
       "ramGB": 6
+    },
+    "erase": {
+      "id": "lama-big-fp32",
+      "runtime": "onnx-lama",
+      "name": "LaMa (big-lama)",
+      "vendor": "삼성 리서치 (원본) · Carve 변환",
+      "license": "Apache 2.0",
+      "infoUrl": "https://github.com/advimman/lama",
+      "url": "https://huggingface.co/Carve/LaMa-ONNX/resolve/c3c0c9e468934d62e79c329e35d82dd09ff8c444/lama_fp32.onnx",
+      "file": "lama_fp32.onnx",
+      "size": 208044816,
+      "sha256": "1faef5301d78db7dda502fe59966957ec4b79dd64e16f03ed96913c7a4eb68d6",
+      "ramGB": 2,
+      "optional": true
     }
   }
 }
