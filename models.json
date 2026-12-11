@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "updated": "2026-12-11",
+  "note": "썬뷰어 추천 AI 모델 목록. 앱이 실행할 때 확인해서, 설치된 모델과 다른 새 추천이 있으면 한 번 알려 줍니다. 중국 기업·기관의 모델은 넣지 않습니다.",
+  "models": {
+    "nukki": {
+      "id": "ben2-base-2025",
+      "runtime": "onnx-ben2",
+      "name": "BEN2 Base",
+      "vendor": "Prama LLC (미국)",
+      "license": "MIT",
+      "infoUrl": "https://huggingface.co/PramaLLC/BEN2",
+      "url": "https://huggingface.co/PramaLLC/BEN2/resolve/e48a20765fb421d19dcdb0bf3cc61e802ca5ec8f/BEN2_Base.onnx",
+      "file": "BEN2_Base.onnx",
+      "size": 222932053,
+      "sha256": "22cea62108ff53b7ccc20f7a008bf30494228d84b1687f29ecbe76936a998101",
+      "ramGB": 4
+    },
+    "translate": {
+      "id": "translategemma-4b-q4km",
+      "runtime": "gguf-translategemma",
+      "name": "TranslateGemma 4B",
+      "vendor": "Google (미국)",
+      "license": "Gemma 이용 약관",
+      "infoUrl": "https://ai.google.dev/gemma/terms",
+      "url": "https://huggingface.co/mradermacher/translategemma-4b-it-GGUF/resolve/d37868f759d2f817a43d28dd80cf9f982ffa62fd/translategemma-4b-it.Q4_K_M.gguf",
+      "file": "translategemma-4b-it.Q4_K_M.gguf",
+      "size": 2489909760,
+      "sha256": "81200d03e843d2ec1ece6eeafe7d13cb6e5211e1fcd336ade55790b683a08330",
+      "ramGB": 6
+    }
+  }
+}
