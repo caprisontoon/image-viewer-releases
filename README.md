@@ -1,7 +1,6 @@
-# 이미지 뷰어 (Windows)
+# CafLens 옛 업데이트 저장소
 
-설치파일과 자동 업데이트 파일만 올려 두는 저장소입니다. 소스 코드는 없습니다.
+CafLens(옛 이름 썬뷰어)의 1.0.22까지의 설치 파일이 있는 곳입니다.
 
-**내려받기:** [Releases](https://github.com/caprisontoon/image-viewer-releases/releases/latest) 에서 `ImageViewer-Setup-<버전>.exe` 를 받아 실행하세요.
-
-설치한 앱은 새 버전이 올라오면 자동으로 내려받아, 다시 시작할 때 적용합니다.
+**1.0.22부터 새 버전은 https://github.com/caprisontoon/caflens/releases 에 올라갑니다.**
+1.0.21 이하를 쓰고 있다면 업데이트 팝업에서 1.0.22로 업데이트하면, 그다음부터는 새 저장소에서 업데이트를 받습니다.

@@ -1,0 +1,27 @@
+name: mirror
+
+# CafLens 1.0.21 이하는 이 저장소에서 업데이트를 찾는다. 1.0.22부터는 caprisontoon/caflens 저장소에서 찾으므로,
+# caflens의 v1.0.22 릴리스를 이 저장소에 한 번 그대로 복사해 옛 버전도 1.0.22로 넘어오게 한다 (다리 역할).
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/mirror.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: v1.0.22
+    steps:
+      - run: |
+          set -e
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then echo "이미 있음"; exit 0; fi
+          mkdir r && cd r
+          gh release download "$TAG" --repo caprisontoon/caflens
+          gh release view "$TAG" --repo caprisontoon/caflens --json body --jq .body > ../notes.md
+          gh release create "$TAG" * --repo "$GITHUB_REPOSITORY" --title "$TAG" --notes-file ../notes.md --latest
